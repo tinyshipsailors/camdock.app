@@ -6,6 +6,19 @@
     <description>CamDock updates</description>
     <language>en</language>
     <item>
+      <title>Version 1.0.3</title>
+      <description><![CDATA[<ul></li><li>Right-click menus on a camera (tile, sidebar row, Floating Camera) and the sidebar's menu now have icons, start with the camera's name and add Take Snapshot; on macOS 27 the icons show even though the system hides menu icons by default</li><li>Monitor: zoom into any camera, in the grid or alone: pinch (or ⌘-scroll with a mouse), ⌘+ / ⌘− / ⌘0, or the zoom buttons that appear on hover. While zoomed, drag or scroll with two fingers to look around; the zoom level shows at the top with Back to 100%</li><li>Manual recording (Pro): Record in the Monitor toolbar or ⌘R records the selected camera; Start Recording / Stop Recording is also in a camera's right-click menu and the Floating Camera's. It stops when you stop it or after 30 minutes. While it records, the video shows “● REC” with the time. Manual clips show in Recent activity and Recordings as Manual and are kept until you delete them</li></ul>]]></description>
+      <sparkle:version>11</sparkle:version>
+      <sparkle:shortVersionString>1.0.3</sparkle:shortVersionString>
+      <pubDate>Mon, 30 Nov 2026 03:47:18 +0000</pubDate>
+      <enclosure
+        url="https://github.com/tinyshipsailors/camdock.app/releases/download/v1.0.3/CamDock-v1.0.3.dmg"
+        sparkle:edSignature="YfyaRvqcqcIi5JLubgZYfKyJzk9afjvL4JwCgGtqpCmQS4uZRDdOC4aOAh0mOQiOdoKtrVrfutf5oo1zv1eFAA=="
+        length="38953268"
+        type="application/octet-stream"
+      />
+    </item>
+    <item>
       <title>Version 1.0.2</title>
       <description><![CDATA[<ul></li><li>Monitor sidebar: the right-click menu now opens anywhere in the sidebar (rows, headers, empty space, the CamDock name); camera rows keep their own menu</li><li>A camera's right-click menu (sidebar row or tile) now has Notify Me, Open the Notch and Record Clips (Pro) for that camera, plus Show Recordings for just its clips</li><li>Settings › Cameras › a camera: each kind of detection shows when the camera last sent it, or “Not received yet” (orange when it's turned on) — the camera's own list of kinds can't be trusted (some Tapo models list person detection but only ever send motion)</li><li>Detection settings are per camera only: each camera has its own (no more “Use All Cameras' settings” or “custom”), and All Cameras keeps video and alert settings. Cameras that followed All Cameras keep the same settings. A camera's page has Use These Settings for All Cameras…; new cameras start with the settings from the welcome or the last Use for All Cameras</li><li>A clip opened from Recent activity goes back to the live view by itself when it ends: 2 seconds to look at the last frame, then “Back to live in 5” with Stay and Back Now (playing it again cancels it). Clips opened from Recordings stay put</li><li>Settings › Recordings: a Record clips switch for each camera, with its clip count</li><li>Settings › Cameras › a camera: Model shows the make, model and firmware the camera reports</li><li>Send Feedback or Report a Bug… in the menu bar menu, the sidebar's right-click menu and Settings › About opens CamDock's page on Ngindie</li><li>Recordings: clips saved in the recordings folder show up again after CamDock's clip list was lost or reset, read back from their file names; a camera removed and added again under the same name gets its earlier clips back; a clip list CamDock can't read is kept aside instead of overwritten</li></ul>]]></description>
       <sparkle:version>10</sparkle:version>
