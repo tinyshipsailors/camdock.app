@@ -6,6 +6,19 @@
     <description>CamDock updates</description>
     <language>en</language>
     <item>
+      <title>Version 1.0.4</title>
+      <description><![CDATA[<ul></li>**What's New**</li></li><li>CamDock is now CamNotch. Your cameras, camera passwords, settings, license and clips stay as they are, and updates keep arriving the same way</li><li>Clips and snapshots keep going to your existing Movies/CamDock and Pictures/CamDock folders; new installs use CamNotch folders</li><li>Export Settings now saves a .camnotch file; .camdock files from earlier versions still import</li><li>The website is now camnotch.com</li></ul>]]></description>
+      <sparkle:version>12</sparkle:version>
+      <sparkle:shortVersionString>1.0.4</sparkle:shortVersionString>
+      <pubDate>Tue, 08 Dec 2026 01:23:26 +0000</pubDate>
+      <enclosure
+        url="https://github.com/tinyshipsailors/camdock.app/releases/download/v1.0.4/CamNotch-v1.0.4.dmg"
+        sparkle:edSignature="8UnXaobo25HX3NtxD7dPPzn82yQEEFjagbghmfOofTVA6K2pU1x/B0lq5mKDDtBasJ2NW9bmkD1k9pGJ03AGBw=="
+        length="38330750"
+        type="application/octet-stream"
+      />
+    </item>
+    <item>
       <title>Version 1.0.3</title>
       <description><![CDATA[<ul></li><li>Right-click menus on a camera (tile, sidebar row, Floating Camera) and the sidebar's menu now have icons, start with the camera's name and add Take Snapshot; on macOS 27 the icons show even though the system hides menu icons by default</li><li>Monitor: zoom into any camera, in the grid or alone: pinch (or ⌘-scroll with a mouse), ⌘+ / ⌘− / ⌘0, or the zoom buttons that appear on hover. While zoomed, drag or scroll with two fingers to look around; the zoom level shows at the top with Back to 100%</li><li>Manual recording (Pro): Record in the Monitor toolbar or ⌘R records the selected camera; Start Recording / Stop Recording is also in a camera's right-click menu and the Floating Camera's. It stops when you stop it or after 30 minutes. While it records, the video shows “● REC” with the time. Manual clips show in Recent activity and Recordings as Manual and are kept until you delete them</li></ul>]]></description>
       <sparkle:version>11</sparkle:version>
