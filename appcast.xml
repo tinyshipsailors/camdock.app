@@ -6,6 +6,19 @@
     <description>CamDock updates</description>
     <language>en</language>
     <item>
+      <title>Version 1.0.5</title>
+      <description><![CDATA[<ul></li>**What's New**</li></li><li>Opening the notch always shows live video, even for a camera that's floating or in the Monitor. That window holds its last frame ("In Quick View") until the notch closes</li></ul>]]></description>
+      <sparkle:version>13</sparkle:version>
+      <sparkle:shortVersionString>1.0.5</sparkle:shortVersionString>
+      <pubDate>Tue, 08 Dec 2026 23:43:03 +0000</pubDate>
+      <enclosure
+        url="https://github.com/tinyshipsailors/camdock.app/releases/download/v1.0.5/CamNotch-v1.0.5.dmg"
+        sparkle:edSignature="y1STsGPBB/k+w8OaEA9CQMUEODTXfz//FoMmwS1YcYizMkYvkoHkPte7+isc59bhCwM5QhS4HcGS86KY6pCWBQ=="
+        length="38336960"
+        type="application/octet-stream"
+      />
+    </item>
+    <item>
       <title>Version 1.0.4</title>
       <description><![CDATA[<ul></li>**What's New**</li></li><li>CamDock is now CamNotch. Your cameras, camera passwords, settings, license and clips stay as they are, and updates keep arriving the same way</li><li>Clips and snapshots keep going to your existing Movies/CamDock and Pictures/CamDock folders; new installs use CamNotch folders</li><li>Export Settings now saves a .camnotch file; .camdock files from earlier versions still import</li><li>The website is now camnotch.com</li></ul>]]></description>
       <sparkle:version>12</sparkle:version>
