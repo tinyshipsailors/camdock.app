@@ -6,6 +6,19 @@
     <description>CamDock updates</description>
     <language>en</language>
     <item>
+      <title>Version 1.0.6</title>
+      <description><![CDATA[<ul></li>**What's New**</li></li><li>Detection recordings now show "● REC" on the camera's video, like manual recordings do</li></li>**Bug Fixes**</li></li><li>A Floating Camera keeps its REC mark while the notch is open, and the hover buttons no longer cover it</li></ul>]]></description>
+      <sparkle:version>14</sparkle:version>
+      <sparkle:shortVersionString>1.0.6</sparkle:shortVersionString>
+      <pubDate>Thu, 10 Dec 2026 05:17:15 +0000</pubDate>
+      <enclosure
+        url="https://github.com/tinyshipsailors/camdock.app/releases/download/v1.0.6/CamNotch-v1.0.6.dmg"
+        sparkle:edSignature="DWtnRu69OGMFVjFc5VqbSu50sTiddtEAhNPFRIghbSa3nkDH5aPRwL47AwkrFN1p7y1G5uXt7AxiY76zCaleDA=="
+        length="38339281"
+        type="application/octet-stream"
+      />
+    </item>
+    <item>
       <title>Version 1.0.5</title>
       <description><![CDATA[<ul></li>**What's New**</li></li><li>Opening the notch always shows live video, even for a camera that's floating or in the Monitor. That window holds its last frame ("In Quick View") until the notch closes</li></ul>]]></description>
       <sparkle:version>13</sparkle:version>
